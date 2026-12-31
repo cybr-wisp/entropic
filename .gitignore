@@ -1,0 +1,77 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+
+# C++ and CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+*.o
+*.pdb
+*.dll
+*.lib
+*.so
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Market data
+data/raw/
+data/processed/
+data/recordings/
+*.duckdb
+*.duckdb.wal
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Research outputs
+results/tmp/
+*.log
+
+# LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+
+# IDE and OS
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Entropic project exclusions
+*.p12
+venv/
+htmlcov/
+*.pyd
+.turbo/
+data/metadata/markets.json
+results/models/
+results/backtests/
+*.joblib
+*.pkl
+logs/
+*.bbl
+*.blg
